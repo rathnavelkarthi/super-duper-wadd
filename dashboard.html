@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCare - Doctor Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body class="dashboard-body">
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>Medical Suite</h2>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>My Appointments</span>
+                    <span class="badge">5</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-users"></i>
+                    <span>Patients</span>
+                    <span class="badge">12</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-prescription-bottle-alt"></i>
+                    <span>Prescriptions</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-flask"></i>
+                    <span>Lab Results</span>
+                    <span class="badge">3</span>
+                </a>
+                <a href="#" class="nav-item">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-summary">
+                <h3>Today's Summary</h3>
+                <div class="summary-item">
+                    <span>Appointments</span>
+                    <span class="summary-number">8</span>
+                </div>
+                <div class="summary-item">
+                    <span>Pending Results</span>
+                    <span class="summary-number">3</span>
+                </div>
+                <div class="summary-item">
+                    <span>New Messages</span>
+                    <span class="summary-number">2</span>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <h1>MediCare</h1>
+                </div>
+                
+                <div class="header-center">
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search patients...">
+                    </div>
+                </div>
+                
+                <div class="header-right">
+                    <button class="icon-btn">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-comment"></i>
+                    </button>
+                    <button class="icon-btn">
+                        <i class="fas fa-bell"></i>
+                    </button>
+                    <div class="user-profile">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=40&h=40&fit=crop&crop=face" alt="Dr. Sarah Johnson">
+                        <div class="user-info">
+                            <span class="user-name">Dr. Sarah Johnson</span>
+                            <span class="user-title">Cardiologist</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <h2 class="page-title">Doctor's Dashboard</h2>
+                
+                <!-- Today's Appointments -->
+                <section class="appointments-section">
+                    <h3>Today's Appointments</h3>
+                    <div class="appointments-grid">
+                        <div class="appointment-card checked-in">
+                            <div class="appointment-status">Checked In</div>
+                            <div class="patient-info">
+                                <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=50&h=50&fit=crop&crop=face" alt="Maria Rodriguez">
+                                <div class="patient-details">
+                                    <h4>Maria Rodriguez</h4>
+                                    <p>Routine Checkup</p>
+                                </div>
+                            </div>
+                            <div class="appointment-time">09:00 - 30 min</div>
+                        </div>
+                        
+                        <div class="appointment-card in-progress">
+                            <div class="appointment-status">In Progress</div>
+                            <div class="patient-info">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=50&h=50&fit=crop&crop=face" alt="John Smith">
+                                <div class="patient-details">
+                                    <h4>John Smith</h4>
+                                    <p>Heart Follow-up</p>
+                                </div>
+                            </div>
+                            <div class="appointment-time">09:30 - 45 min</div>
+                        </div>
+                        
+                        <div class="appointment-card scheduled">
+                            <div class="appointment-status">Scheduled</div>
+                            <div class="patient-info">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=50&h=50&fit=crop&crop=face" alt="Emily Chen">
+                                <div class="patient-details">
+                                    <h4>Emily Chen</h4>
+                                    <p>Consultation</p>
+                                </div>
+                            </div>
+                            <div class="appointment-time">10:15 - 60 min</div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Key Metrics -->
+                <section class="metrics-section">
+                    <div class="metric-card">
+                        <div class="metric-value">247</div>
+                        <div class="metric-label">Active Patients</div>
+                        <div class="metric-change positive">+12 this week</div>
+                        <div class="metric-chart">
+                            <svg viewBox="0 0 100 30" class="chart">
+                                <polyline points="0,25 20,20 40,15 60,10 80,5 100,0" stroke="#4CAF50" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-value">3</div>
+                        <div class="metric-label">Critical Alerts</div>
+                        <div class="metric-change negative">-2 from yesterday</div>
+                        <div class="metric-chart">
+                            <svg viewBox="0 0 100 30" class="chart">
+                                <polyline points="0,5 20,10 40,15 60,20 80,18 100,15" stroke="#F44336" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                    
+                    <div class="metric-card">
+                        <div class="metric-value">2</div>
+                        <div class="metric-label">Admissions Today</div>
+                        <div class="metric-change positive">+2 from yesterday</div>
+                        <div class="metric-chart">
+                            <svg viewBox="0 0 100 30" class="chart">
+                                <polyline points="0,20 20,18 40,15 60,12 80,8 100,5" stroke="#4CAF50" stroke-width="2" fill="none"/>
+                            </svg>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- Lab Results -->
+                <section class="lab-results-section">
+                    <div class="section-header">
+                        <h3>Lab Results</h3>
+                        <div class="section-controls">
+                            <div class="search-box">
+                                <i class="fas fa-search"></i>
+                                <input type="text" placeholder="Search results...">
+                            </div>
+                            <select class="filter-select">
+                                <option>All Status</option>
+                                <option>Completed</option>
+                                <option>Pending</option>
+                                <option>Critical</option>
+                            </select>
+                            <select class="filter-select">
+                                <option>All Priority</option>
+                                <option>High</option>
+                                <option>Medium</option>
+                                <option>Low</option>
+                            </select>
+                            <button class="icon-btn">
+                                <i class="fas fa-filter"></i>
+                            </button>
+                            <button class="icon-btn">
+                                <i class="fas fa-download"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="results-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Patient</th>
+                                    <th>Test Type</th>
+                                    <th>Category</th>
+                                    <th>Status</th>
+                                    <th>Pri</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>
+                                        <div class="patient-cell">
+                                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=30&h=30&fit=crop&crop=face" alt="Maria Rodriguez">
+                                            <div>
+                                                <div class="patient-name">Maria Rodriguez</div>
+                                                <div class="patient-id">P-2024-001, LAB-001</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Complete Blood Count (CBC)</td>
+                                    <td>Hematology</td>
+                                    <td><span class="status-badge critical">Critical</span></td>
+                                    <td>High</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="patient-cell">
+                                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=30&h=30&fit=crop&crop=face" alt="John Smith">
+                                            <div>
+                                                <div class="patient-name">John Smith</div>
+                                                <div class="patient-id">P-2024-002, LAB-002</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Lipid Panel</td>
+                                    <td>Chemistry</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                    <td>Medium</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="patient-cell">
+                                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=30&h=30&fit=crop&crop=face" alt="Emily Chen">
+                                            <div>
+                                                <div class="patient-name">Emily Chen</div>
+                                                <div class="patient-id">P-2024-003, LAB-003</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Thyroid Function Tests</td>
+                                    <td>Endocrinology</td>
+                                    <td><span class="status-badge pending">Pending</span></td>
+                                    <td>Low</td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <div class="patient-cell">
+                                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=30&h=30&fit=crop&crop=face" alt="Robert Johnson">
+                                            <div>
+                                                <div class="patient-name">Robert Johnson</div>
+                                                <div class="patient-id">P-2024-004, LAB-004</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td>Liver Function Tests</td>
+                                    <td>Chemistry</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                    <td>Medium</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <!-- Right Sidebar -->
+        <aside class="right-sidebar">
+            <div class="tasks-section">
+                <div class="tasks-header">
+                    <h3>Today's Tasks</h3>
+                    <span class="pending-badge">Pending 5</span>
+                </div>
+                
+                <div class="tasks-list">
+                    <div class="task-item priority-high">
+                        <div class="task-content">
+                            <span class="task-text">Call Maria Rodriguez about test results</span>
+                            <span class="task-time">10:30 AM</span>
+                        </div>
+                    </div>
+                    <div class="task-item">
+                        <div class="task-content">
+                            <span class="task-text">Review John Smith's MRI scan</span>
+                            <span class="task-time">10:30 AM</span>
+                        </div>
+                    </div>
+                    <div class="task-item">
+                        <div class="task-content">
+                            <span class="task-text">Follow up with Emily Chen prescription</span>
+                            <span class="task-time">2:00 PM</span>
+                        </div>
+                    </div>
+                    <div class="task-item">
+                        <div class="task-content">
+                            <span class="task-text">Complete weekly reports</span>
+                            <span class="task-time">End of day</span>
+                        </div>
+                    </div>
+                    <div class="task-item">
+                        <div class="task-content">
+                            <span class="task-text">Check lab results for Robert Johnson</span>
+                            <span class="task-time">2:00 PM</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="add-task-btn">+ Add New Task</button>
+            </div>
+            
+            <div class="quick-stats-section">
+                <h3>Quick Stats</h3>
+                <div class="stats-content">
+                    <p>Additional statistics and insights will be displayed here.</p>
+                </div>
+            </div>
+        </aside>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
